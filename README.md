@@ -1,5 +1,7 @@
 # FIDFN
 
+[![Paper](https://img.shields.io/badge/Paper-Online-blue)](http://manu46.magtech.com.cn/Jweb_prai/CN/abstract/abstract12908.shtml)
+
 This repository contains the official PyTorch implementation of FIDFN.
 
 ## 环境要求
